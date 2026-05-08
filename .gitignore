@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+src/__pycache__/
+
+# Data & Private Files
+# We ignore the actual resumes to protect privacy 
+# and prevent the repo from getting too heavy.
+data/resumes/*
+outputs/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# System Files
+.DS_Store
+Thumbs.db
